@@ -47,7 +47,11 @@ export function initReveal(): void {
       }),
     { threshold: 0.1, rootMargin: "0px 0px -40px 0px" },
   );
-  items.forEach((i) => io.observe(i));
+  // Ce qui est déjà à l'écran au chargement s'affiche tout de suite (pas d'écran vide en attendant l'animation).
+  items.forEach((i) => {
+    if (i.getBoundingClientRect().top < window.innerHeight && !i.closest("[hidden]")) i.classList.add("visible");
+    else io.observe(i);
+  });
 }
 
 /** Onglets conformes au motif ARIA « Tabs » (flèches, Début, Fin). */

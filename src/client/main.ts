@@ -4,9 +4,8 @@ import { initActivity, initRepoBadges } from "./github.ts";
 import { initProjectFilters } from "./projects.ts";
 import { initCopy, initCounters, initNav, initReveal, initRotator, initTabs, initTilt } from "./ui.ts";
 
-document.documentElement.classList.add("js");
-
 const start = () => {
+  document.documentElement.classList.add("js");
   initNav();
   initTabs();
   initReveal();
