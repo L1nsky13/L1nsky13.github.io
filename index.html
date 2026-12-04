@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Théodore Najman — Développeur web junior · Stage & alternance</title>
+  <meta name="description" content="Portfolio de Théodore Najman, étudiant en Bachelor Informatique à Aix Ynov Campus. Développement web front et back (HTML/CSS/JS, Go, Node.js, React, Python). À la recherche d'un stage ou d'une alternance.">
+  <meta property="og:title" content="Théodore Najman — Développeur web junior">
+  <meta property="og:description" content="Étudiant B2 Informatique à Aix Ynov Campus, à la recherche d'un stage ou d'une alternance en développement web.">
+  <meta property="og:image" content="images/theodore.jpg">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230e0f13'/><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-family='Arial' font-weight='700' font-size='30' fill='%23ff8a1f'>TN</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#projets">Aller aux projets</a>
+
+  <header class="nav" id="top">
+    <div class="wrap nav__inner">
+      <a href="#top" class="brand"><span class="brand__mark">TN</span> Théodore Najman</a>
+      <button class="nav__toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="menu" class="nav__links">
+        <a href="#experiences">Expériences</a>
+        <a href="#projets">Projets</a>
+        <a href="#handball">Handball</a>
+        <a href="#services">Services</a>
+        <a href="#contact" class="btn btn--small">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="wrap hero__grid">
+        <div class="hero__text reveal">
+          <p class="status"><span class="dot"></span> Disponible pour un stage ou une alternance</p>
+          <h1>Je code des sites web,<br><span class="accent">du front au back.</span></h1>
+          <p class="lead">Étudiant en <strong>Bachelor Informatique (B2)</strong> à Aix Ynov Campus. Je construis des sites dynamiques en HTML/CSS/JS, Go, Node.js et React — et je les mets au service de vrais clubs, de vraies associations, de vrais utilisateurs.</p>
+          <div class="hero__cta">
+            <a class="btn" href="mailto:theodore.najman@gmail.com?subject=Proposition%20de%20stage%20%2F%20alternance">Me proposer un stage</a>
+            <a class="btn btn--ghost" href="#projets">Voir mes projets</a>
+          </div>
+          <ul class="stack" aria-label="Technologies">
+            <li>HTML / CSS / JS</li><li>Go</li><li>Node.js</li><li>React + TypeScript</li><li>Python · FastAPI</li><li>SQL</li><li>Java</li>
+          </ul>
+        </div>
+        <div class="hero__photo reveal">
+          <div class="photo-frame">
+            <img src="images/theodore.jpg" alt="Portrait de Théodore Najman" width="1336" height="2000">
+          </div>
+          <div class="badge badge--tl"><strong>12</strong> dépôts GitHub</div>
+          <div class="badge badge--br"><strong>Aix</strong> Ynov Campus</div>
+        </div>
+      </div>
+      <div class="wrap facts reveal">
+        <div><strong>B2</strong><span>Bachelor Informatique</span></div>
+        <div><strong>15+</strong><span>projets réalisés</span></div>
+        <div><strong>2</strong><span>sites de clubs de handball</span></div>
+        <div><strong>FR · EN B1</strong><span>langues</span></div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCES -->
+    <section id="experiences" class="section">
+      <div class="wrap">
+        <header class="section__head reveal">
+          <p class="kicker">01 — Expériences</p>
+          <h2>Le terrain avant le code.</h2>
+          <p class="section__sub">Accueil du public, gestion de caisse, encadrement d'équipes : des expériences qui m'ont appris la rigueur, la réactivité et le travail en équipe.</p>
+        </header>
+
+        <div class="tabs reveal" role="tablist" aria-label="Type d'expérience">
+          <button role="tab" aria-selected="true" aria-controls="exp-ete" id="tab-ete" class="tab is-active">Jobs d'été</button>
+          <button role="tab" aria-selected="false" aria-controls="exp-benevole" id="tab-benevole" class="tab">Bénévolats</button>
+        </div>
+
+        <div id="exp-ete" role="tabpanel" aria-labelledby="tab-ete" class="panel is-active">
+          <ol class="timeline">
+            <li class="tl-item reveal">
+              <span class="tl-date">Juil. — Août 2026</span>
+              <h3>Agent d'accueil et de caisse saisonnier</h3>
+              <p class="tl-org">Métropole Aix-Marseille · Parking du lac de Peyrolles</p>
+              <ul>
+                <li>Gestion de caisse et des encaissements</li>
+                <li>Accueil et orientation du public</li>
+                <li>Résolution rapide des imprévus techniques (pannes, barrières)</li>
+              </ul>
+              <div class="tags"><span>Relation client</span><span>Autonomie</span><span>Gestion d'incidents</span></div>
+            </li>
+            <li class="tl-item reveal">
+              <span class="tl-date">Juil. — Août 2024</span>
+              <h3>Serveur</h3>
+              <p class="tl-org">SAS Manoaia · Buvette du Plantain, Peyrolles-en-Provence</p>
+              <ul>
+                <li>Travail en équipe pendant le rush estival</li>
+                <li>Gestion du flux de clients</li>
+                <li>Réactivité face aux imprévus du service</li>
+              </ul>
+              <div class="tags"><span>Travail d'équipe</span><span>Gestion du stress</span></div>
+            </li>
+          </ol>
+        </div>
+
+        <div id="exp-benevole" role="tabpanel" aria-labelledby="tab-benevole" class="panel" hidden>
+          <ol class="timeline">
+            <li class="tl-item reveal">
+              <span class="tl-date">Depuis 2026</span>
+              <h3>Entraîneur des gardiens U18</h3>
+              <p class="tl-org">BVHC Peyrollais · Gymnase St-Roch</p>
+              <ul>
+                <li>Analyse des comportements et du placement des gardiens dans leur cage</li>
+                <li>Préparation et animation des séances spécifiques</li>
+              </ul>
+              <div class="tags"><span>Pédagogie</span><span>Analyse</span></div>
+            </li>
+            <li class="tl-item reveal">
+              <span class="tl-date">Depuis 2025</span>
+              <h3>Coach / Entraîneur U7</h3>
+              <p class="tl-org">BVHC Peyrollais · Gymnase St-Roch</p>
+              <ul>
+                <li>Organisation des entraînements et gestion du groupe</li>
+                <li>Renfort sur les autres sections lors des absences de coachs (entraînements et matchs)</li>
+              </ul>
+              <div class="tags"><span>Leadership</span><span>Organisation</span></div>
+            </li>
+            <li class="tl-item reveal">
+              <span class="tl-date">Depuis 2022</span>
+              <h3>Bénévole événementiel</h3>
+              <p class="tl-org">Comité des fêtes de Peyrolles-en-Provence</p>
+              <ul>
+                <li>Organisation d'événements mobilisant plus de 100 bénévoles</li>
+              </ul>
+              <div class="tags"><span>Coordination</span><span>Engagement associatif</span></div>
+            </li>
+          </ol>
+        </div>
+
+        <div class="edu reveal">
+          <div class="edu__item"><span class="edu__year">Depuis 2025</span><strong>Bachelor Informatique</strong><span>Aix Ynov Campus, Aix-en-Provence</span></div>
+          <div class="edu__item"><span class="edu__year">2022 — 2025</span><strong>Baccalauréat Général</strong><span>Lycée Paul-Cézanne, Aix-en-Provence</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJETS -->
+    <section id="projets" class="section section--alt">
+      <div class="wrap">
+        <header class="section__head reveal">
+          <p class="kicker">02 — Projets</p>
+          <h2>Ce que j'ai construit.</h2>
+          <p class="section__sub">Les projets de cours d'Ynov, tous en ligne sur GitHub, et les projets que je mène à côté, pour des clubs et pour le plaisir.</p>
+        </header>
+
+        <div class="tabs reveal" role="tablist" aria-label="Type de projet">
+          <button role="tab" aria-selected="true" aria-controls="proj-ynov" id="tab-ynov" class="tab is-active">Ynov</button>
+          <button role="tab" aria-selected="false" aria-controls="proj-perso" id="tab-perso" class="tab">Personnel</button>
+        </div>
+
+        <!-- YNOV -->
+        <div id="proj-ynov" role="tabpanel" aria-labelledby="tab-ynov" class="panel is-active">
+          <div class="filters" role="group" aria-label="Filtrer par technologie">
+            <button class="chip is-active" data-filter="all">Tous</button>
+            <button class="chip" data-filter="js">JavaScript / Node</button>
+            <button class="chip" data-filter="go">Go</button>
+            <button class="chip" data-filter="react">React + TS</button>
+            <button class="chip" data-filter="html">HTML / CSS</button>
+          </div>
+
+          <div class="grid">
+            <article class="card card--featured reveal" data-tags="js">
+              <div class="card__visual v-konekt"><span>KONEKT</span></div>
+              <div class="card__body">
+                <p class="card__meta">Projet JS · 2026</p>
+                <h3>Konekt — boutique de maillots de handball</h3>
+                <p>Site e-commerce de maillots de clubs européens (EHF Champions League, Liqui Moly StarLigue). Serveur Node.js écrit avec le module <code>http</code> natif, sans framework, vues EJS et données JSON.</p>
+                <div class="tags"><span>Node.js</span><span>EJS</span><span>JavaScript</span><span>CSS</span></div>
+                <a class="link" href="https://github.com/L1nsky13/Projet-JS_Konekt" target="_blank" rel="noopener">Voir le dépôt →</a>
+              </div>
+            </article>
+
+            <article class="card card--featured reveal" data-tags="go">
+              <div class="card__visual v-f1"><span>F1 · 2025</span></div>
+              <div class="card__body">
+                <p class="card__meta">TP API · 2026</p>
+                <h3>API Formula 1 2025</h3>
+                <p>Site dynamique en Go qui consomme l'API Ergast/Jolpica : pilotes et écuries de la saison 2025, recherche globale et système de favoris.</p>
+                <div class="tags"><span>Go</span><span>API REST</span><span>HTML/CSS</span></div>
+                <a class="link" href="https://github.com/L1nsky13/TP-API" target="_blank" rel="noopener">Voir le dépôt →</a>
+              </div>
+            </article>
+
+            <article class="card reveal" data-tags="react">
+              <div class="card__visual v-provincia"><span>PROVINCIA</span></div>
+              <div class="card__body">
+                <p class="card__meta">Ydays · projet d'équipe</p>
+                <h3>Provincia</h3>
+                <p>Application d'apprentissage des langues régionales réalisée en équipe pendant les Ydays : landing page Next.js + Tailwind et back-end PHP.</p>
+                <div class="tags"><span>Next.js</span><span>TypeScript</span><span>Tailwind</span><span>PHP</span></div>
+                <div class="links">
+                  <a class="link" href="https://github.com/emsouk/provinciaFront" target="_blank" rel="noopener">Front →</a>
+                  <a class="link" href="https://github.com/EnzoMEKERKE/back_provincia" target="_blank" rel="noopener">Back →</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card reveal" data-tags="go">
+              <div class="card__visual v-p4"><span class="p4"><i></i><i></i><i></i><i></i></span></div>
+              <div class="card__body">
+                <p class="card__meta">Go · 2025</p>
+                <h3>Puissance 4</h3>
+                <p>Le jeu de Puissance 4 codé en Go : grille, tours de jeu et détection des alignements gagnants.</p>
+                <div class="tags"><span>Go</span><span>Algorithmie</span></div>
+                <a class="link" href="https://github.com/L1nsky13/Puissance4-Ynov" target="_blank" rel="noopener">Voir le dépôt →</a>
+              </div>
+            </article>
+
+            <article class="card reveal" data-tags="js">
+              <div class="card__visual v-todo"><span>✓ TODO</span></div>
+              <div class="card__body">
+                <p class="card__meta">Node.js · 2026</p>
+                <h3>Todo App</h3>
+                <p>Application de tâches avec une API REST complète sous Express.js (routes, contrôleurs) et une interface en HTML/CSS/JS.</p>
+                <div class="tags"><span>Express.js</span><span>API REST</span><span>JavaScript</span></div>
+                <a class="link" href="https://github.com/L1nsky13/todoapp_js" target="_blank" rel="noopener">Voir le dépôt →</a>
+              </div>
+            </article>
+
+            <article class="card reveal" data-tags="html go">
+              <div class="card__visual v-portfolio"><span>&lt;/&gt;</span></div>
+              <div class="card__body">
+                <p class="card__meta">TP Portfolio · 2026</p>
+                <h3>Portfolio assisté par IA</h3>
+                <p>Premier portfolio construit avec l'IA, avec une contrainte : documenter chaque prompt et la progression étape par étape. Déployé sur Scalingo.</p>
+                <div class="tags"><span>HTML/CSS/JS</span><span>Go</span><span>Scalingo</span></div>
+                <a class="link" href="https://github.com/L1nsky13/TP-Portfolio" target="_blank" rel="noopener">Voir le dépôt →</a>
+              </div>
+            </article>
+
+            <article class="card reveal" data-tags="react">
+              <div class="card__visual v-simpsons"><span>D'oh!</span></div>
+              <div class="card__body">
+                <p class="card__meta">React + TS · 2026</p>
+                <h3>Les Simpson</h3>
+                <p>Application React + TypeScript (Vite) autour de l'univers des Simpson : composants, props et typage.</p>
+                <div class="tags"><span>React</span><span>TypeScript</span><span>Vite</span></div>
+                <a class="link" href="https://github.com/L1nsky13/TP_Les_Simpson_Theodore_NAJMAN" target="_blank" rel="noopener">Voir le dépôt →</a>
+              </div>
+            </article>
+
+            <article class="card reveal" data-tags="react">
+              <div class="card__visual v-react"><span>⚛ API</span></div>
+              <div class="card__body">
+                <p class="card__meta">React + TS · 2026</p>
+                <h3>TP API (React)</h3>
+                <p>Appels à une API externe depuis React : chargement asynchrone, états de chargement et affichage des données.</p>
+                <div class="tags"><span>React</span><span>TypeScript</span><span>fetch</span></div>
+                <a class="link" href="https://github.com/L1nsky13/TP_API" target="_blank" rel="noopener">Voir le dépôt →</a>
+              </div>
+            </article>
+
+            <article class="card reveal" data-tags="react">
+              <div class="card__visual v-react2"><span>⚛ Context</span></div>
+              <div class="card__body">
+                <p class="card__meta">React · 2026</p>
+                <h3>TP Context</h3>
+                <p>Gestion d'un état global partagé entre composants avec l'API Context de React.</p>
+                <div class="tags"><span>React</span><span>Context API</span></div>
+                <a class="link" href="https://github.com/L1nsky13/TP_Context" target="_blank" rel="noopener">Voir le dépôt →</a>
+              </div>
+            </article>
+
+            <article class="card reveal" data-tags="react">
+              <div class="card__visual v-quest"><span>Quêtes</span></div>
+              <div class="card__body">
+                <p class="card__meta">React + TS · 2026</p>
+                <h3>Quêtes React</h3>
+                <p>Série d'exercices progressifs (quêtes) pour maîtriser les bases de React et TypeScript.</p>
+                <div class="tags"><span>React</span><span>TypeScript</span></div>
+                <a class="link" href="https://github.com/L1nsky13/quests_quetes.dev_Theodore_NAJMAN" target="_blank" rel="noopener">Voir le dépôt →</a>
+              </div>
+            </article>
+
+            <article class="card reveal" data-tags="html">
+              <div class="card__visual v-landing"><span>LANDING</span></div>
+              <div class="card__body">
+                <p class="card__meta">HTML/CSS · 2025</p>
+                <h3>Landing page — vente de F1</h3>
+                <p>Landing page fictive où la FIA vend les monoplaces de son musée. Objectif : maîtriser HTML, CSS et Flexbox.</p>
+                <div class="tags"><span>HTML</span><span>CSS</span><span>Flexbox</span></div>
+                <a class="link" href="https://github.com/L1nsky13/TP-creation-landing-page" target="_blank" rel="noopener">Voir le dépôt →</a>
+              </div>
+            </article>
+
+            <article class="card reveal" data-tags="go">
+              <div class="card__visual v-go"><span>Go · web</span></div>
+              <div class="card__body">
+                <p class="card__meta">Go · 2025</p>
+                <h3>Rendre un site web dynamique</h3>
+                <p>Serveur web en Go avec templates HTML pour générer des pages dynamiques côté serveur.</p>
+                <div class="tags"><span>Go</span><span>Templates</span><span>HTML/CSS</span></div>
+                <a class="link" href="https://github.com/L1nsky13/Tp-Rendre-un-site-web-dynamique" target="_blank" rel="noopener">Voir le dépôt →</a>
+              </div>
+            </article>
+
+            <article class="card reveal" data-tags="go">
+              <div class="card__visual v-git"><span>git</span></div>
+              <div class="card__body">
+                <p class="card__meta">Go · 2025</p>
+                <h3>TP Git</h3>
+                <p>Premier TP de la formation : prise en main de Git (commits, branches, fusion) sur un petit programme Go.</p>
+                <div class="tags"><span>Git</span><span>Go</span></div>
+                <a class="link" href="https://github.com/L1nsky13/tp-git-Theodore-Najman" target="_blank" rel="noopener">Voir le dépôt →</a>
+              </div>
+            </article>
+          </div>
+          <p class="more reveal"><a class="btn btn--ghost" href="https://github.com/L1nsky13" target="_blank" rel="noopener">Tout voir sur GitHub</a></p>
+        </div>
+
+        <!-- PERSO -->
+        <div id="proj-perso" role="tabpanel" aria-labelledby="tab-perso" class="panel" hidden>
+          <div class="grid grid--perso">
+            <article class="card card--wide reveal">
+              <div class="card__visual v-bvhc"><span>BVHC<br><small>Peyrollais</small></span></div>
+              <div class="card__body">
+                <p class="card__meta">Site de club · Node.js</p>
+                <h3>Site du BVHC Peyrollais</h3>
+                <p>Refonte du site de mon club : site public, serveur Node.js sans dépendance et <strong>espace club</strong> sécurisé (comptes, mot de passe) pour publier les actualités. Base SQLite, envoi d'images, tests automatisés, intégration des widgets de matchs et d'effectifs.</p>
+                <div class="tags"><span>Node.js</span><span>SQLite</span><span>Authentification</span><span>HTML/CSS/JS</span></div>
+              </div>
+            </article>
+
+            <article class="card card--wide reveal">
+              <div class="card__visual v-pertuis"><span>HBC<br><small>Pertuis</small></span></div>
+              <div class="card__body">
+                <p class="card__meta">Site de club · Python + JS</p>
+                <h3>Site du HBC Pertuis</h3>
+                <p>Site statique (accueil, matchs, classements, entraînements, effectifs) alimenté par un <strong>script Python</strong> qui récupère tout seul les résultats de la FFHB et détecte les nouvelles phases de compétition. Mise à jour automatique via GitHub Actions, protection des noms des joueurs mineurs.</p>
+                <div class="tags"><span>Python</span><span>GitHub Actions</span><span>Scraping</span><span>JavaScript</span></div>
+              </div>
+            </article>
+
+            <article class="card card--wide reveal">
+              <div class="card__visual v-tiktok"><span>France<br>en débat</span></div>
+              <div class="card__body">
+                <p class="card__meta">Création de contenu · IA</p>
+                <h3>France en Débat — compte TikTok</h3>
+                <p>Compte TikTok de vidéos de débat politique générées avec l'IA : écriture, génération des voix et des visuels, montage et publication. Un terrain d'expérimentation pour les outils d'IA générative.</p>
+                <div class="tags"><span>IA générative</span><span>Montage vidéo</span><span>Réseaux sociaux</span></div>
+                <a class="link" href="https://www.tiktok.com/@franceendebat27" target="_blank" rel="noopener">Voir le compte →</a>
+              </div>
+            </article>
+
+            <article class="card card--wide reveal">
+              <div class="card__visual v-portfolio2"><span>TN</span></div>
+              <div class="card__body">
+                <p class="card__meta">Ce site</p>
+                <h3>Ce portfolio</h3>
+                <p>Site statique en HTML, CSS et JavaScript, sans framework, responsive et accessible (navigation clavier, onglets ARIA), hébergé sur GitHub Pages.</p>
+                <div class="tags"><span>HTML/CSS/JS</span><span>GitHub Pages</span><span>Accessibilité</span></div>
+                <a class="link" href="https://github.com/L1nsky13/L1nsky13.github.io" target="_blank" rel="noopener">Voir le dépôt →</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HANDBALL -->
+    <section id="handball" class="section hb">
+      <div class="wrap">
+        <header class="section__head reveal">
+          <p class="kicker kicker--hb">03 — Centre d'intérêt</p>
+          <h2>Gardien de but au <span class="hb-accent">BVHC Peyrollais</span>.</h2>
+          <p class="section__sub">Le handball, c'est ma deuxième équipe. Numéro 36, 1,94 m, gardien en Pré-Nationale masculine. Dans la cage, on apprend à analyser vite, à rester calme sous pression et à remobiliser le groupe après chaque but encaissé.</p>
+        </header>
+
+        <div class="hb-stats reveal">
+          <div class="hb-stat"><strong data-count="692">692</strong><span>arrêts</span></div>
+          <div class="hb-stat"><strong data-count="92">92</strong><span>matchs joués</span></div>
+          <div class="hb-stat"><strong>7,5</strong><span>arrêts par match</span></div>
+          <div class="hb-stat"><strong data-count="6">6</strong><span>saisons</span></div>
+        </div>
+
+        <div class="hb-grid">
+          <div class="hb-card reveal">
+            <h3>Saison par saison</h3>
+            <div class="table-wrap">
+              <table class="hb-table">
+                <thead><tr><th scope="col">Saison</th><th scope="col">Équipe</th><th scope="col">Matchs</th><th scope="col">Arrêts</th><th scope="col">Bilan</th></tr></thead>
+                <tbody>
+                  <tr><td>2026-27</td><td>BVHC Peyrollais</td><td>12</td><td><span class="bar" style="--w:65%"></span>133</td><td>4V 0N 8D</td></tr>
+                  <tr><td>2025-26</td><td>BVHC Peyrollais</td><td>23</td><td><span class="bar" style="--w:100%"></span>204</td><td>10V 1N 12D</td></tr>
+                  <tr><td>2024-25</td><td>BVHC Peyrollais</td><td>17</td><td><span class="bar" style="--w:43%"></span>87</td><td>5V 1N 11D</td></tr>
+                  <tr><td>2023-24</td><td>BVHC Peyrollais</td><td>14</td><td><span class="bar" style="--w:27%"></span>56</td><td>6V 2N 6D</td></tr>
+                  <tr><td>2022-23</td><td>Pertuis Peyrolles Provence Luberon</td><td>18</td><td><span class="bar" style="--w:68%"></span>138</td><td>12V 1N 5D</td></tr>
+                  <tr><td>2021-22</td><td>BVHC Peyrollais</td><td>8</td><td><span class="bar" style="--w:36%"></span>74</td><td>4V 1N 3D</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="hb-card reveal">
+            <h3>Derniers matchs <small>(Pré-Nationale, 2026-27)</small></h3>
+            <ul class="matches">
+              <li><span class="m-date">28/11</span><span class="m-teams">Peyrolles — Provence Aix UC</span><span class="m-score loss">26-29</span><span class="m-saves">9 arr.</span></li>
+              <li><span class="m-date">21/11</span><span class="m-teams">Peyrolles — Digne-les-Bains</span><span class="m-score win">33-27</span><span class="m-saves">10 arr.</span></li>
+              <li><span class="m-date">14/11</span><span class="m-teams">Rognac Velaux — Peyrolles</span><span class="m-score loss">33-27</span><span class="m-saves">4 arr.</span></li>
+              <li><span class="m-date">07/11</span><span class="m-teams">Peyrolles — Saint-Martin</span><span class="m-score loss">30-35</span><span class="m-saves">6 arr.</span></li>
+              <li><span class="m-date">31/10</span><span class="m-teams">Châteauneuf — Peyrolles</span><span class="m-score loss">41-33</span><span class="m-saves">13 arr.</span></li>
+              <li><span class="m-date">17/10</span><span class="m-teams">Éguilles — Peyrolles</span><span class="m-score win">27-30</span><span class="m-saves">15 arr.</span></li>
+              <li><span class="m-date">10/10</span><span class="m-teams">Peyrolles — Côte Bleue</span><span class="m-score win">25-17</span><span class="m-saves">8 arr.</span></li>
+              <li><span class="m-date">03/10</span><span class="m-teams">Peyrolles — Bollène</span><span class="m-score win">33-21</span><span class="m-saves">13 arr.</span></li>
+              <li><span class="m-date">19/09</span><span class="m-teams">Peyrolles — Carpentras</span><span class="m-score loss">28-37</span><span class="m-saves best">19 arr.</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="hb-foot reveal">
+          <div class="hb-profile">
+            <span><b>Poste</b> Gardien</span><span><b>N°</b> 36</span><span><b>Taille</b> 1,94 m</span><span><b>Bilan</b> 41V · 6N · 45D</span><span><b>Coaching</b> U7 &amp; gardiens U18</span>
+          </div>
+          <a class="btn btn--hb" href="https://handstats.fr/players/6313067100971" target="_blank" rel="noopener">Mes stats sur HandStats</a>
+        </div>
+        <p class="hb-source">Statistiques issues de HandStats, au 4 décembre 2026.</p>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="section">
+      <div class="wrap">
+        <header class="section__head reveal">
+          <p class="kicker">04 — Services</p>
+          <h2>Ce que je peux apporter à votre équipe.</h2>
+          <p class="section__sub">En stage ou en alternance, je veux être utile dès les premières semaines.</p>
+        </header>
+        <div class="services">
+          <article class="service reveal">
+            <div class="service__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8h18M8 21h8"/></svg>
+            </div>
+            <h3>Sites vitrines</h3>
+            <p>Des sites clairs, rapides et responsives pour des clubs, associations et petites structures, comme ceux que j'ai faits pour le BVHC Peyrollais et le HBC Pertuis.</p>
+          </article>
+          <article class="service reveal">
+            <div class="service__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg>
+            </div>
+            <h3>Intégration front-end</h3>
+            <p>Transformer une maquette en pages HTML/CSS/JS ou en composants React + TypeScript fidèles et accessibles.</p>
+          </article>
+          <article class="service reveal">
+            <div class="service__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg>
+            </div>
+            <h3>Back-end &amp; API</h3>
+            <p>Serveurs et API REST en Go, Node.js (Express) ou Python (FastAPI), avec une base SQL derrière.</p>
+          </article>
+          <article class="service reveal">
+            <div class="service__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-3-6.7L21 8M21 3v5h-5"/></svg>
+            </div>
+            <h3>Automatisation</h3>
+            <p>Scripts qui récupèrent et mettent à jour des données tout seuls (résultats sportifs, exports), déclenchés par GitHub Actions.</p>
+          </article>
+        </div>
+
+        <div class="skills reveal">
+          <h3>Compétences</h3>
+          <div class="skills__grid">
+            <div><strong>HTML, CSS, JS</strong><span>Depuis le lycée : sites dynamiques front &amp; back</span></div>
+            <div><strong>Go</strong><span>Serveurs web, templates, consommation d'API</span></div>
+            <div><strong>React + TypeScript</strong><span>Composants, hooks, Context, Vite</span></div>
+            <div><strong>Node.js</strong><span>Express, module http natif, EJS</span></div>
+            <div><strong>Python</strong><span>Bases solides, FastAPI, scripts d'automatisation</span></div>
+            <div><strong>SQL</strong><span>Requêtes, création de tables et relations</span></div>
+            <div><strong>Java</strong><span>Notions de base</span></div>
+            <div><strong>Outils</strong><span>Git, GitHub Actions, Docker, Scalingo</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+      <div class="wrap contact__inner reveal">
+        <p class="kicker">05 — Contact</p>
+        <h2>Un stage ou une alternance à pourvoir&nbsp;?</h2>
+        <p class="section__sub">Je suis basé près d'Aix-en-Provence et disponible pour un stage ou une alternance en développement web. Écrivez-moi, je réponds vite.</p>
+        <a class="btn btn--big" href="mailto:theodore.najman@gmail.com?subject=Proposition%20de%20stage%20%2F%20alternance">theodore.najman@gmail.com</a>
+        <ul class="socials">
+          <li><a href="https://github.com/L1nsky13" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/th%C3%A9odore-najman-a98a0939a" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://www.tiktok.com/@franceendebat27" target="_blank" rel="noopener">TikTok</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <span>© 2026 Théodore Najman</span>
+      <a href="#top">Retour en haut ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
