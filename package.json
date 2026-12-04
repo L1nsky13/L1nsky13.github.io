@@ -1,0 +1,19 @@
+{
+  "name": "portfolio-theodore-najman",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Portfolio de Théodore Najman — généré en TypeScript avec Node.js",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "tsx src/build.ts",
+    "dev": "tsx src/server.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "esbuild": "^0.24.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}
