@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projets — Théodore Najman</title>
+  <meta name="description" content="Projets de Théodore Najman : projets Ynov et projets personnels.">
+  <meta property="og:title" content="Théodore Najman — Développeur web junior">
+  <meta property="og:description" content="Étudiant B2 Informatique à Aix Ynov Campus, à la recherche d'un stage ou d'une alternance en développement web.">
+  <meta property="og:image" content="images/theodore.jpg">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230e0f13'/><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-family='Arial' font-weight='700' font-size='30' fill='%23ff8a1f'>TN</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"><body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+
+  <header class="nav" id="top">
+    <div class="wrap nav__inner">
+      <a href="index.html" class="brand"><span class="brand__mark">TN</span> Théodore Najman</a>
+      <button class="nav__toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="menu" class="nav__links">
+        <a href="experiences.html">Expériences</a>
+        <a href="projets.html" class="active" aria-current="page">Projets</a>
+        <a href="centre-interet.html">Centre d'intérêt</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html" class="btn btn--small">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <section id="projets" class="page-top section section--alt">
+      <div class="wrap">
+        <header class="section__head reveal">
+          <p class="kicker">02 — Projets</p>
+          <h1 class="page-title">Ce que j'ai construit.</h1>
+          <p class="section__sub">Les projets de cours d'Ynov, tous en ligne sur GitHub, et les projets que je mène à côté, pour des clubs et pour le plaisir.</p>
+        </header>
+
+        <div class="tabs reveal" role="tablist" aria-label="Type de projet">
+          <button role="tab" aria-selected="true" aria-controls="proj-ynov" id="tab-ynov" class="tab is-active">Ynov</button>
+          <button role="tab" aria-selected="false" aria-controls="proj-perso" id="tab-perso" class="tab">Personnel</button>
+        </div>
+
+        <!-- YNOV -->
+        <div id="proj-ynov" role="tabpanel" aria-labelledby="tab-ynov" class="panel is-active">
+          <div class="filters" role="group" aria-label="Filtrer par technologie">
+            <button class="chip is-active" data-filter="all">Tous</button>
+            <button class="chip" data-filter="js">JavaScript / Node</button>
+            <button class="chip" data-filter="go">Go</button>
+            <button class="chip" data-filter="react">React + TS</button>
+            <button class="chip" data-filter="html">HTML / CSS</button>
+          </div>
+
+          <div class="grid">
+            <article class="card card--featured reveal" data-tags="js">
+              <div class="card__visual v-konekt"><span>KONEKT</span></div>
+              <div class="card__body">
+                <p class="card__meta">Projet JS · 2026</p>
+                <h3>Konekt — boutique de maillots de handball</h3>
+                <p>Site e-commerce de maillots de clubs européens (EHF Champions League, Liqui Moly StarLigue). Serveur Node.js écrit avec le module <code>http</code> natif, sans framework, vues EJS et données JSON.</p>
+                <div class="tags"><span>Node.js</span><span>EJS</span><span>JavaScript</span><span>CSS</span></div>
+                <a class="link" href="https://github.com/L1nsky13/Projet-JS_Konekt" target="_blank" rel="noopener">Voir le dépôt →</a>
+              </div>
+            </article>
+
+            <article class="card card--featured reveal" data-tags="go">
+              <div class="card__visual v-f1"><span>F1 · 2025</span></div>
+              <div class="card__body">
+                <p class="card__meta">TP API · 2026</p>
+                <h3>API Formula 1 2025</h3>
+                <p>Site dynamique en Go qui consomme l'API Ergast/Jolpica : pilotes et écuries de la saison 2025, recherche globale et système de favoris.</p>
+                <div class="tags"><span>Go</span><span>API REST</span><span>HTML/CSS</span></div>
+                <a class="link" href="https://github.com/L1nsky13/TP-API" target="_blank" rel="noopener">Voir le dépôt →</a>
+              </div>
+            </article>
+
+            <article class="card reveal" data-tags="react">
+              <div class="card__visual v-provincia"><span>PROVINCIA</span></div>
+              <div class="card__body">
+                <p class="card__meta">Ydays · projet d'équipe</p>
+                <h3>Provincia</h3>
+                <p>Application d'apprentissage des langues régionales réalisée en équipe pendant les Ydays : landing page Next.js + Tailwind et back-end PHP.</p>
+                <div class="tags"><span>Next.js</span><span>TypeScript</span><span>Tailwind</span><span>PHP</span></div>
+                <div class="links">
+                  <a class="link" href="https://github.com/emsouk/provinciaFront" target="_blank" rel="noopener">Front →</a>
+                  <a class="link" href="https://github.com/EnzoMEKERKE/back_provincia" target="_blank" rel="noopener">Back →</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card reveal" data-tags="go">
+              <div class="card__visual v-p4"><span class="p4"><i></i><i></i><i></i><i></i></span></div>
+              <div class="card__body">
+                <p class="card__meta">Go · 2025</p>
+                <h3>Puissance 4</h3>
+                <p>Le jeu de Puissance 4 codé en Go : grille, tours de jeu et détection des alignements gagnants.</p>
+                <div class="tags"><span>Go</span><span>Algorithmie</span></div>
+                <a class="link" href="https://github.com/L1nsky13/Puissance4-Ynov" target="_blank" rel="noopener">Voir le dépôt →</a>
+              </div>
+            </article>
+
+            <article class="card reveal" data-tags="js">
+              <div class="card__visual v-todo"><span>✓ TODO</span></div>
+              <div class="card__body">
+                <p class="card__meta">Node.js · 2026</p>
+                <h3>Todo App</h3>
+                <p>Application de tâches avec une API REST complète sous Express.js (routes, contrôleurs) et une interface en HTML/CSS/JS.</p>
+                <div class="tags"><span>Express.js</span><span>API REST</span><span>JavaScript</span></div>
+                <a class="link" href="https://github.com/L1nsky13/todoapp_js" target="_blank" rel="noopener">Voir le dépôt →</a>
+              </div>
+            </article>
+
+            <article class="card reveal" data-tags="html go">
+              <div class="card__visual v-portfolio"><span>&lt;/&gt;</span></div>
+              <div class="card__body">
+                <p class="card__meta">TP Portfolio · 2026</p>
+                <h3>Portfolio assisté par IA</h3>
+                <p>Premier portfolio construit avec l'IA, avec une contrainte : documenter chaque prompt et la progression étape par étape. Déployé sur Scalingo.</p>
+                <div class="tags"><span>HTML/CSS/JS</span><span>Go</span><span>Scalingo</span></div>
+                <a class="link" href="https://github.com/L1nsky13/TP-Portfolio" target="_blank" rel="noopener">Voir le dépôt →</a>
+              </div>
+            </article>
+
+            <article class="card reveal" data-tags="react">
+              <div class="card__visual v-simpsons"><span>D'oh!</span></div>
+              <div class="card__body">
+                <p class="card__meta">React + TS · 2026</p>
+                <h3>Les Simpson</h3>
+                <p>Application React + TypeScript (Vite) autour de l'univers des Simpson : composants, props et typage.</p>
+                <div class="tags"><span>React</span><span>TypeScript</span><span>Vite</span></div>
+                <a class="link" href="https://github.com/L1nsky13/TP_Les_Simpson_Theodore_NAJMAN" target="_blank" rel="noopener">Voir le dépôt →</a>
+              </div>
+            </article>
+
+            <article class="card reveal" data-tags="react">
+              <div class="card__visual v-react"><span>⚛ API</span></div>
+              <div class="card__body">
+                <p class="card__meta">React + TS · 2026</p>
+                <h3>TP API (React)</h3>
+                <p>Appels à une API externe depuis React : chargement asynchrone, états de chargement et affichage des données.</p>
+                <div class="tags"><span>React</span><span>TypeScript</span><span>fetch</span></div>
+                <a class="link" href="https://github.com/L1nsky13/TP_API" target="_blank" rel="noopener">Voir le dépôt →</a>
+              </div>
+            </article>
+
+            <article class="card reveal" data-tags="react">
+              <div class="card__visual v-react2"><span>⚛ Context</span></div>
+              <div class="card__body">
+                <p class="card__meta">React · 2026</p>
+                <h3>TP Context</h3>
+                <p>Gestion d'un état global partagé entre composants avec l'API Context de React.</p>
+                <div class="tags"><span>React</span><span>Context API</span></div>
+                <a class="link" href="https://github.com/L1nsky13/TP_Context" target="_blank" rel="noopener">Voir le dépôt →</a>
+              </div>
+            </article>
+
+            <article class="card reveal" data-tags="react">
+              <div class="card__visual v-quest"><span>Quêtes</span></div>
+              <div class="card__body">
+                <p class="card__meta">React + TS · 2026</p>
+                <h3>Quêtes React</h3>
+                <p>Série d'exercices progressifs (quêtes) pour maîtriser les bases de React et TypeScript.</p>
+                <div class="tags"><span>React</span><span>TypeScript</span></div>
+                <a class="link" href="https://github.com/L1nsky13/quests_quetes.dev_Theodore_NAJMAN" target="_blank" rel="noopener">Voir le dépôt →</a>
+              </div>
+            </article>
+
+            <article class="card reveal" data-tags="html">
+              <div class="card__visual v-landing"><span>LANDING</span></div>
+              <div class="card__body">
+                <p class="card__meta">HTML/CSS · 2025</p>
+                <h3>Landing page — vente de F1</h3>
+                <p>Landing page fictive où la FIA vend les monoplaces de son musée. Objectif : maîtriser HTML, CSS et Flexbox.</p>
+                <div class="tags"><span>HTML</span><span>CSS</span><span>Flexbox</span></div>
+                <a class="link" href="https://github.com/L1nsky13/TP-creation-landing-page" target="_blank" rel="noopener">Voir le dépôt →</a>
+              </div>
+            </article>
+
+            <article class="card reveal" data-tags="go">
+              <div class="card__visual v-go"><span>Go · web</span></div>
+              <div class="card__body">
+                <p class="card__meta">Go · 2025</p>
+                <h3>Rendre un site web dynamique</h3>
+                <p>Serveur web en Go avec templates HTML pour générer des pages dynamiques côté serveur.</p>
+                <div class="tags"><span>Go</span><span>Templates</span><span>HTML/CSS</span></div>
+                <a class="link" href="https://github.com/L1nsky13/Tp-Rendre-un-site-web-dynamique" target="_blank" rel="noopener">Voir le dépôt →</a>
+              </div>
+            </article>
+
+            <article class="card reveal" data-tags="go">
+              <div class="card__visual v-git"><span>git</span></div>
+              <div class="card__body">
+                <p class="card__meta">Go · 2025</p>
+                <h3>TP Git</h3>
+                <p>Premier TP de la formation : prise en main de Git (commits, branches, fusion) sur un petit programme Go.</p>
+                <div class="tags"><span>Git</span><span>Go</span></div>
+                <a class="link" href="https://github.com/L1nsky13/tp-git-Theodore-Najman" target="_blank" rel="noopener">Voir le dépôt →</a>
+              </div>
+            </article>
+          </div>
+          <p class="more reveal"><a class="btn btn--ghost" href="https://github.com/L1nsky13" target="_blank" rel="noopener">Tout voir sur GitHub</a></p>
+        </div>
+
+        <!-- PERSO -->
+        <div id="proj-perso" role="tabpanel" aria-labelledby="tab-perso" class="panel" hidden>
+          <div class="grid grid--perso">
+            <article class="card card--wide reveal">
+              <div class="card__visual v-bvhc"><span>BVHC<br><small>Peyrollais</small></span></div>
+              <div class="card__body">
+                <p class="card__meta">Site de club · Node.js</p>
+                <h3>Site du BVHC Peyrollais</h3>
+                <p>Refonte du site de mon club : site public, serveur Node.js sans dépendance et <strong>espace club</strong> sécurisé (comptes, mot de passe) pour publier les actualités. Base SQLite, envoi d'images, tests automatisés, intégration des widgets de matchs et d'effectifs.</p>
+                <div class="tags"><span>Node.js</span><span>SQLite</span><span>Authentification</span><span>HTML/CSS/JS</span></div>
+              </div>
+            </article>
+
+            <article class="card card--wide reveal">
+              <div class="card__visual v-pertuis"><span>HBC<br><small>Pertuis</small></span></div>
+              <div class="card__body">
+                <p class="card__meta">Site de club · Python + JS</p>
+                <h3>Site du HBC Pertuis</h3>
+                <p>Site statique (accueil, matchs, classements, entraînements, effectifs) alimenté par un <strong>script Python</strong> qui récupère tout seul les résultats de la FFHB et détecte les nouvelles phases de compétition. Mise à jour automatique via GitHub Actions, protection des noms des joueurs mineurs.</p>
+                <div class="tags"><span>Python</span><span>GitHub Actions</span><span>Scraping</span><span>JavaScript</span></div>
+              </div>
+            </article>
+
+            <article class="card card--wide reveal">
+              <div class="card__visual v-tiktok"><span>France<br>en débat</span></div>
+              <div class="card__body">
+                <p class="card__meta">Création de contenu · IA</p>
+                <h3>France en Débat — compte TikTok</h3>
+                <p>Compte TikTok de vidéos de débat politique générées avec l'IA : écriture, génération des voix et des visuels, montage et publication. Un terrain d'expérimentation pour les outils d'IA générative.</p>
+                <div class="tags"><span>IA générative</span><span>Montage vidéo</span><span>Réseaux sociaux</span></div>
+                <a class="link" href="https://www.tiktok.com/@franceendebat27" target="_blank" rel="noopener">Voir le compte →</a>
+              </div>
+            </article>
+
+            <article class="card card--wide reveal">
+              <div class="card__visual v-portfolio2"><span>TN</span></div>
+              <div class="card__body">
+                <p class="card__meta">Ce site</p>
+                <h3>Ce portfolio</h3>
+                <p>Site statique en HTML, CSS et JavaScript, sans framework, responsive et accessible (navigation clavier, onglets ARIA), hébergé sur GitHub Pages.</p>
+                <div class="tags"><span>HTML/CSS/JS</span><span>GitHub Pages</span><span>Accessibilité</span></div>
+                <a class="link" href="https://github.com/L1nsky13/L1nsky13.github.io" target="_blank" rel="noopener">Voir le dépôt →</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <span>© 2026 Théodore Najman</span>
+      <a href="#top">Retour en haut ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

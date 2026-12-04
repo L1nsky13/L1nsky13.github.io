@@ -264,3 +264,17 @@ code { font-size: .9em; background: #ffffff14; padding: .1em .35em; border-radiu
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .js .reveal { opacity: 1; transform: none; }
 }
+
+/* Pages */
+.page-title { font-size: clamp(2.2rem, 5vw, 3.4rem); }
+.page-top { min-height: calc(100vh - 70px - 70px); }
+.explore { display: grid; grid-template-columns: repeat(5, 1fr); gap: 1.2rem; }
+.explore__card { display: flex; flex-direction: column; padding: 1.6rem 1.4rem; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); text-decoration: none; transition: transform .3s, border-color .3s; }
+.explore__card:hover { transform: translateY(-5px); border-color: #ff8a1f88; }
+.explore__card p { color: var(--muted); font-size: .93rem; }
+.explore__num { font-family: var(--font-title); color: var(--accent); font-weight: 700; margin-bottom: 1rem; }
+.explore__go { margin-top: auto; font-weight: 600; color: var(--accent); }
+.explore__card--accent { background: linear-gradient(160deg, #ff8a1f, #b8360a); border-color: transparent; }
+.explore__card--accent p, .explore__card--accent .explore__num, .explore__card--accent .explore__go { color: #fff; }
+@media (max-width: 1000px) { .explore { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .explore { grid-template-columns: 1fr; } }
