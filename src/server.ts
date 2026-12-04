@@ -37,6 +37,8 @@ const server = createServer(async (req, res) => {
   const url = new URL(req.url ?? "/", "http://localhost");
   let path = decodeURIComponent(url.pathname);
   if (path.endsWith("/")) path += "index.html";
+  // Comme GitHub Pages : /projets sert projets.html
+  else if (!extname(path)) path += ".html";
   const file = normalize(join(dist, path));
   if (!file.startsWith(dist + sep)) {
     res.writeHead(403).end("Interdit");

@@ -12,6 +12,9 @@ export interface Page {
   body: () => SafeHtml;
 }
 
+/** URL propre : "index.html" → "/", "projets.html" → "/projets" (GitHub Pages sert le .html tout seul). */
+export const href = (file: string): string => (file === "index.html" ? "/" : `/${file.replace(/\.html$/, "")}`);
+
 const navItems: { key: PageKey; file: string; label: string }[] = [
   { key: "experiences", file: "experiences.html", label: "Expériences" },
   { key: "projets", file: "projets.html", label: "Projets" },
@@ -34,13 +37,13 @@ export const layout = (page: Page, version: string): string =>
   <meta property="og:title" content="${page.title}">
   <meta property="og:description" content="${page.description}">
   <meta property="og:image" content="${profile.siteUrl}images/theodore.jpg">
-  <link rel="canonical" href="${profile.siteUrl}${page.file === "index.html" ? "" : page.file}">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="${profile.siteUrl.replace(/\/$/, "")}${href(page.file)}">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=${version}">
-  <script type="module" src="assets/main.js?v=${version}"></script>
+  <link rel="stylesheet" href="/styles.css?v=${version}">
+  <script type="module" src="/assets/main.js?v=${version}"></script>
 </head>
 <body data-page="${page.key}">
   <a class="skip" href="#contenu">Aller au contenu principal</a>
@@ -48,7 +51,7 @@ export const layout = (page: Page, version: string): string =>
 
   <header class="nav">
     <div class="wrap nav__inner">
-      <a href="index.html" class="brand"${current(page.key === "accueil")}>
+      <a href="/" class="brand"${current(page.key === "accueil")}>
         <span class="brand__mark" aria-hidden="true">TN</span>
         <span>Théodore Najman<span class="visually-hidden"> — accueil</span></span>
       </a>
@@ -58,8 +61,8 @@ export const layout = (page: Page, version: string): string =>
       </button>
       <nav id="menu" class="nav__links" aria-label="Navigation principale">
         <ul>
-          ${navItems.map((n) => html`<li><a href="${n.file}"${current(n.key === page.key)}>${n.label}</a></li>`)}
-          <li><a href="contact.html" class="btn btn--small"${current(page.key === "contact")}>Contact</a></li>
+          ${navItems.map((n) => html`<li><a href="${href(n.file)}"${current(n.key === page.key)}>${n.label}</a></li>`)}
+          <li><a href="/contact" class="btn btn--small"${current(page.key === "contact")}>Contact</a></li>
         </ul>
       </nav>
     </div>

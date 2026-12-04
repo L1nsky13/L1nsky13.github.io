@@ -1,6 +1,7 @@
 import { mailto, profile } from "../../data/profile.ts";
 import { personalProjects, ynovProjects } from "../../data/projects.ts";
 import { html } from "../html.ts";
+import { href } from "../layout.ts";
 
 const explore = [
   { n: "01", file: "experiences.html", title: "Expériences", text: "Jobs d'été et bénévolats : accueil, caisse, service, coaching." },
@@ -25,7 +26,7 @@ export const home = () => html`
           <p class="lead">Étudiant en <strong>Bachelor Informatique (B2)</strong> à ${profile.school}. Je construis des sites dynamiques en TypeScript, Node.js, React et Go — et je les mets au service de vrais clubs, de vraies associations, de vrais utilisateurs.</p>
           <div class="hero__cta">
             <a class="btn" href="${mailto()}">Me proposer un stage</a>
-            <a class="btn btn--ghost" href="projets.html">Voir mes projets</a>
+            <a class="btn btn--ghost" href="/projets">Voir mes projets</a>
           </div>
           <ul class="stack" aria-label="Technologies que j'utilise">
             ${profile.stack.map((s) => html`<li>${s}</li>`)}
@@ -33,7 +34,7 @@ export const home = () => html`
         </div>
         <div class="hero__photo reveal">
           <div class="photo-frame" data-tilt>
-            <img src="images/theodore.jpg" alt="Théodore Najman, souriant, bras croisés, devant le mur Aix Ynov Campus" width="1336" height="2000" fetchpriority="high">
+            <img src="/images/theodore.jpg" alt="Théodore Najman, souriant, bras croisés, devant le mur Aix Ynov Campus" width="1336" height="2000" fetchpriority="high">
           </div>
           <p class="badge badge--tl"><strong>${ynovProjects.length + personalProjects.length}</strong> projets</p>
           <p class="badge badge--br"><strong>B2</strong> Ynov Informatique</p>
@@ -57,7 +58,7 @@ export const home = () => html`
         </header>
         <ul class="explore">
           ${explore.map(
-            (e, i) => html`<li class="reveal"><a class="explore__card${i === 4 ? " explore__card--accent" : ""}" href="${e.file}">
+            (e, i) => html`<li class="reveal"><a class="explore__card${i === 4 ? " explore__card--accent" : ""}" href="${href(e.file)}">
             <span class="explore__num" aria-hidden="true">${e.n}</span>
             <h3>${e.title}</h3>
             <p>${e.text}</p>
