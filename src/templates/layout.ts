@@ -32,7 +32,7 @@ export const layout = (page: Page, version: string): string =>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>${page.title}</title>
   <meta name="description" content="${page.description}">
-  <meta name="theme-color" content="#0e0f13">
+  <meta name="theme-color" content="#0b0e17">
   <meta property="og:type" content="website">
   <meta property="og:title" content="${page.title}">
   <meta property="og:description" content="${page.description}">

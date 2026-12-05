@@ -11,6 +11,7 @@ export const ynovProjects: Project[] = [
   {
     repo: "L1nsky13/Projet-JS_Konekt",
     title: "Konekt — boutique de maillots de handball",
+    screenshot: "konekt",
     meta: "Projet JS",
     year: 2026,
     description:
@@ -23,6 +24,7 @@ export const ynovProjects: Project[] = [
   {
     repo: "L1nsky13/TP-API",
     title: "API Formula 1 2025",
+    screenshot: "f1-api",
     meta: "TP API",
     year: 2026,
     description:
@@ -34,6 +36,7 @@ export const ynovProjects: Project[] = [
   },
   {
     title: "Provincia",
+    screenshot: "provincia",
     meta: "Ydays · projet d'équipe",
     year: 2026,
     description:
@@ -61,6 +64,7 @@ export const ynovProjects: Project[] = [
   {
     repo: "L1nsky13/todoapp_js",
     title: "Todo App",
+    screenshot: "todo-app",
     meta: "Node.js",
     year: 2026,
     description:
@@ -73,6 +77,7 @@ export const ynovProjects: Project[] = [
   {
     repo: "L1nsky13/TP-Portfolio",
     title: "Portfolio assisté par IA",
+    screenshot: "tp-portfolio",
     meta: "TP Portfolio",
     year: 2026,
     description:
@@ -85,6 +90,7 @@ export const ynovProjects: Project[] = [
   {
     repo: "L1nsky13/TP_Les_Simpson_Theodore_NAJMAN",
     title: "Les Simpson",
+    screenshot: "simpsons",
     meta: "React + TS",
     year: 2026,
     description: "Application React + TypeScript (Vite) autour de l'univers des Simpson : composants, props et typage.",
@@ -118,6 +124,7 @@ export const ynovProjects: Project[] = [
   {
     repo: "L1nsky13/quests_quetes.dev_Theodore_NAJMAN",
     title: "Quêtes React",
+    screenshot: "react-quetes",
     meta: "React + TS",
     year: 2026,
     description: "Série d'exercices progressifs (quêtes) pour maîtriser les bases de React et TypeScript.",
@@ -129,6 +136,7 @@ export const ynovProjects: Project[] = [
   {
     repo: "L1nsky13/TP-creation-landing-page",
     title: "Landing page — vente de F1",
+    screenshot: "landing-f1",
     meta: "HTML/CSS",
     year: 2025,
     description: "Landing page fictive où la FIA vend les monoplaces de son musée. Objectif : maîtriser HTML, CSS et Flexbox.",
@@ -140,6 +148,7 @@ export const ynovProjects: Project[] = [
   {
     repo: "L1nsky13/Tp-Rendre-un-site-web-dynamique",
     title: "Rendre un site web dynamique",
+    screenshot: "go-site-dynamique",
     meta: "Go",
     year: 2025,
     description: "Serveur web en Go avec templates HTML pour générer des pages dynamiques côté serveur.",
@@ -163,22 +172,24 @@ export const ynovProjects: Project[] = [
 
 export const personalProjects: Project[] = [
   {
-    title: "Site du BVHC Peyrollais",
-    meta: "Site de club · Node.js",
+    title: "Maquette de site pour le BVHC Peyrollais",
+    screenshot: "bvhc-maquette",
+    meta: "Maquette · Node.js",
     year: 2026,
     description:
-      "Refonte du site de mon club : site public, serveur Node.js sans dépendance et espace club sécurisé (comptes, mot de passe) pour publier les actualités. Base SQLite, envoi d'images, tests automatisés, intégration des widgets de matchs et d'effectifs.",
+      "Maquette réalisée de ma propre initiative pour montrer au club ce que je peux lui construire : site public, serveur Node.js sans dépendance et espace club sécurisé (comptes, mot de passe) pour publier les actualités. Base SQLite, envoi d'images, tests automatisés.",
     tags: ["Node.js", "SQLite", "Authentification", "HTML/CSS/JS"],
     tech: ["js"],
     visual: "v-bvhc",
     visualText: "BVHC",
   },
   {
-    title: "Site du HBC Pertuis",
-    meta: "Site de club · Python + JS",
+    title: "Maquette de site pour le HBC Pertuis",
+    screenshot: "hbc-pertuis",
+    meta: "Maquette · Python + JS",
     year: 2026,
     description:
-      "Site statique (accueil, matchs, classements, entraînements, effectifs) alimenté par un script Python qui récupère tout seul les résultats de la FFHB et détecte les nouvelles phases de compétition. Mise à jour automatique via GitHub Actions, protection des noms des joueurs mineurs.",
+      "Maquette proposée au club pour montrer mon savoir-faire : site statique (accueil, matchs, classements, entraînements, effectifs) alimenté par un script Python qui récupère tout seul les résultats de la FFHB. Mise à jour automatique via GitHub Actions, protection des noms des joueurs mineurs.",
     tags: ["Python", "GitHub Actions", "Scraping", "JavaScript"],
     tech: ["js"],
     visual: "v-pertuis",
@@ -199,6 +210,7 @@ export const personalProjects: Project[] = [
   {
     repo: "L1nsky13/L1nsky13.github.io",
     title: "Ce portfolio",
+    screenshot: "portfolio",
     meta: "TypeScript · Node.js",
     year: 2026,
     description:

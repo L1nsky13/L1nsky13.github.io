@@ -29,6 +29,8 @@ export interface Project {
   visual: string;
   /** Texte affiché dans le visuel (décoratif) */
   visualText: string;
+  /** Capture d'écran de la page d'accueil (public/images/projets/<nom>.jpg) */
+  screenshot?: string;
   year: number;
   links?: { label: string; href: string }[];
 }

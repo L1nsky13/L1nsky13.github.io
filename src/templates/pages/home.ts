@@ -23,7 +23,7 @@ export const home = () => html`
           <button type="button" class="rotator-toggle" data-rotator-toggle aria-pressed="false" hidden>
             <span class="rotator-toggle__icon" aria-hidden="true"></span><span class="visually-hidden">Mettre en pause l'animation du titre</span>
           </button>
-          <p class="lead">Étudiant en <strong>Bachelor Informatique (B2)</strong> à ${profile.school}. Je construis des sites dynamiques en TypeScript, Node.js, React et Go — et je les mets au service de vrais clubs, de vraies associations, de vrais utilisateurs.</p>
+          <p class="lead">Étudiant en <strong>2e année de Bachelor, filière IA &amp; Data</strong>, à ${profile.school}. Je construis des sites dynamiques en TypeScript, Node.js, React et Go, et je me spécialise maintenant dans la donnée et l'intelligence artificielle.</p>
           <div class="hero__cta">
             <a class="btn" href="${mailto()}">Me proposer un stage</a>
             <a class="btn btn--ghost" href="/projets">Voir mes projets</a>
@@ -37,14 +37,14 @@ export const home = () => html`
             <img src="/images/theodore.jpg" alt="Théodore Najman, souriant, bras croisés, devant le mur Aix Ynov Campus" width="1336" height="2000" fetchpriority="high">
           </div>
           <p class="badge badge--tl"><strong>${ynovProjects.length + personalProjects.length}</strong> projets</p>
-          <p class="badge badge--br"><strong>B2</strong> Ynov Informatique</p>
+          <p class="badge badge--br"><strong>B2</strong> IA &amp; Data</p>
         </div>
       </div>
       <div class="wrap">
         <dl class="facts reveal">
-          <div><dt>Formation</dt><dd>Bachelor Informatique</dd></div>
+          <div><dt>Formation</dt><dd>Bachelor IA &amp; Data</dd></div>
           <div><dt>Projets Ynov</dt><dd><span data-count="${ynovProjects.length}">${ynovProjects.length}</span> sur GitHub</dd></div>
-          <div><dt>Projets perso</dt><dd>2 sites de clubs, 1 compte IA</dd></div>
+          <div><dt>Projets perso</dt><dd>2 maquettes de clubs, 1 compte IA</dd></div>
           <div><dt>Langues</dt><dd>${profile.languages}</dd></div>
         </dl>
       </div>

@@ -27,7 +27,11 @@ export const projectCard = (p: Project, idx: number): SafeHtml => {
           <li class="card reveal" data-tech="${p.tech.join(" ")}" data-year="${p.year}" data-index="${idx}"
               data-search="${[p.title, p.description, ...p.tags].join(" ").toLowerCase()}">
             <article aria-labelledby="proj-${slug(p.title)}">
-              <div class="card__visual ${p.visual}" aria-hidden="true"><span>${p.visualText}</span></div>
+              ${p.screenshot
+                ? html`<figure class="card__shot">
+                <img src="/images/projets/${p.screenshot}.jpg" alt="Aperçu de la page d'accueil : ${p.title}" width="960" height="600" loading="lazy" decoding="async">
+              </figure>`
+                : html`<div class="card__visual ${p.visual}" aria-hidden="true"><span>${p.visualText}</span></div>`}
               <div class="card__body">
                 <p class="card__meta">${p.meta} · ${p.year}</p>
                 <h3 id="proj-${slug(p.title)}">${p.title}</h3>

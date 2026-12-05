@@ -15,7 +15,7 @@ export const pages: Page[] = [
     label: "Accueil",
     title: `${name} — Développeur web junior · Stage & alternance`,
     description:
-      "Portfolio de Théodore Najman, étudiant en Bachelor Informatique à Aix Ynov Campus. Développement web en TypeScript, Node.js, React et Go. À la recherche d'un stage ou d'une alternance.",
+      "Portfolio de Théodore Najman, étudiant en 2e année de Bachelor IA & Data à Aix Ynov Campus. Développement web en TypeScript, Node.js, React, Go et Python. À la recherche d'un stage ou d'une alternance.",
     body: home,
   },
   {

@@ -10,8 +10,8 @@ export const profile = {
   linkedin: "https://www.linkedin.com/in/th%C3%A9odore-najman-a98a0939a",
   tiktok: "https://www.tiktok.com/@franceendebat27",
   siteUrl: "https://l1nsky13.github.io/",
-  roles: ["du front au back.", "en TypeScript.", "en Go et Node.js.", "pour de vrais utilisateurs."],
-  stack: ["TypeScript", "HTML / CSS / JS", "Node.js", "React", "Go", "Python · FastAPI", "SQL", "Java"],
+  roles: ["du front au back.", "en TypeScript.", "en Go et Node.js.", "avec la data et l'IA.", "pour de vrais utilisateurs."],
+  stack: ["TypeScript", "Python", "HTML / CSS / JS", "Node.js", "React", "Go", "SQL", "FastAPI", "Java"],
   languages: "Français (natif) · Anglais (B1)",
 } as const;
 
@@ -42,6 +42,18 @@ export const experiences: Experience[] = [
       "Réactivité face aux imprévus du service",
     ],
     skills: ["Travail d'équipe", "Gestion du stress"],
+  },
+  {
+    kind: "benevolat",
+    period: "5 novembre 2026",
+    title: "Service aux spectateurs — France / Roumanie",
+    org: "Ligue Région Sud de handball · Arena du Pays d'Aix",
+    missions: [
+      "Recruté par la Ligue Région Sud pour le match de qualification à l'EHF Euro 2028 de l'équipe de France",
+      "Contrôle et scan des billets à l'entrée des spectateurs",
+      "Démontage du terrain après la rencontre",
+    ],
+    skills: ["Accueil du public", "Événement international", "Travail en équipe"],
   },
   {
     kind: "benevolat",
@@ -76,6 +88,7 @@ export const experiences: Experience[] = [
 ];
 
 export const education: Education[] = [
-  { period: "Depuis 2025", title: "Bachelor Informatique", school: "Aix Ynov Campus, Aix-en-Provence" },
+  { period: "Depuis 2026", title: "Bachelor IA & Data — 2e année", school: "Aix Ynov Campus, Aix-en-Provence" },
+  { period: "2025 — 2026", title: "Bachelor Informatique — 1re année", school: "Aix Ynov Campus, Aix-en-Provence" },
   { period: "2022 — 2025", title: "Baccalauréat Général", school: "Lycée Paul-Cézanne, Aix-en-Provence" },
 ];

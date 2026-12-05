@@ -4,7 +4,7 @@ export const services: Service[] = [
   {
     icon: '<rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8h18M8 21h8"/>',
     title: "Sites vitrines",
-    text: "Des sites clairs, rapides et responsives pour des clubs, associations et petites structures, comme ceux que j'ai faits pour le BVHC Peyrollais et le HBC Pertuis.",
+    text: "Des sites clairs, rapides et responsives pour des clubs, associations et petites structures, comme les maquettes que j'ai proposées au BVHC Peyrollais et au HBC Pertuis.",
   },
   {
     icon: '<path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/>',
